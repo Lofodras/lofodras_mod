@@ -41,7 +41,5 @@ public class ModBlocks {
     public static void registerModBlocks() {
         LofodrasMod.LOGGER.info("Registering Mod Blocks for " + LofodrasMod.MOD_ID);
 
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.BUILDING_BLOCKS)
-                .register(entries -> entries.accept(SUN_BLOCK));
     }
 }

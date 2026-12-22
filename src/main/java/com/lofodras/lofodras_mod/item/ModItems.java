@@ -23,7 +23,5 @@ public class ModItems {
     public static void registerModItems() {
         LofodrasMod.LOGGER.info("Registering Mod Items for " + LofodrasMod.MOD_ID);
 
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS)
-                .register(entries -> entries.accept(SUN_ITEM));
     }
 }

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "lofodras_mod:sun_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "lofodras_mod:sun_item"
+  }
+}

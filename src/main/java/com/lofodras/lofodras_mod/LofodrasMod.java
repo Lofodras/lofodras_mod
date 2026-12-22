@@ -1,6 +1,7 @@
 package com.lofodras.lofodras_mod;
 
 import com.lofodras.lofodras_mod.block.ModBlocks;
+import com.lofodras.lofodras_mod.item.ModItemGroups;
 import com.lofodras.lofodras_mod.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
@@ -19,6 +20,7 @@ public class LofodrasMod implements ModInitializer {
 		LOGGER.info("Hello I'm Lofodras!");
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
+		ModItemGroups.registerItemGroups();
 	}
 
 	public static ResourceLocation id(String path) {
